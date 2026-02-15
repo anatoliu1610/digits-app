@@ -42,7 +42,7 @@ const ui = {
 
 const colors = ['#fecaca','#fde68a','#bbf7d0','#bfdbfe','#e9d5ff','#fbcfe8','#a7f3d0','#ddd6fe','#fed7aa','#bae6fd'];
 
-let lang = (localStorage.getItem('digits_lang') || (navigator.language || '').toLowerCase().startsWith('ru') ? 'ru' : 'en');
+let lang = (localStorage.getItem('digits_lang') || 'ru');
 
 function speak(n){
   if (!window.speechSynthesis) return;
