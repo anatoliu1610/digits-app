@@ -1,0 +1,16 @@
+:root { font-family: system-ui, sans-serif; }
+body { margin: 0; background: #f7fbff; color: #1d2a3a; }
+.app { max-width: 760px; margin: 0 auto; padding: 16px; }
+h1 { text-align: center; margin: 8px 0 20px; }
+.card { background: #fff; border-radius: 16px; padding: 16px; margin-bottom: 14px; box-shadow: 0 4px 18px rgba(0,0,0,.07); }
+.grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.btn { border: 0; border-radius: 12px; padding: 12px; font-size: 1.1rem; cursor: pointer; background: #dbeafe; }
+.btn:hover { filter: brightness(.97); }
+.display { margin-top: 12px; text-align: center; font-size: 5rem; font-weight: 700; color: #0b4ea2; min-height: 96px; }
+.options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 8px 0; }
+.row { display: flex; align-items: center; gap: 12px; }
+.result { font-weight: 700; }
+@media (max-width: 560px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+  .display { font-size: 4rem; }
+}
