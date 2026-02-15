@@ -8,16 +8,25 @@
 </head>
 <body>
   <main class="app">
-    <h1>Learn Digits 1–10</h1>
+    <header class="top">
+      <h1 id="title">Learn Digits 1–10</h1>
+      <div class="lang">
+        <label for="langSelect" class="sr">Language</label>
+        <select id="langSelect" class="select">
+          <option value="en">English</option>
+          <option value="ru">Русский</option>
+        </select>
+      </div>
+    </header>
 
     <section class="card">
-      <h2>Tap a digit</h2>
+      <h2 id="tapTitle">Tap a digit</h2>
       <div id="digits" class="grid"></div>
       <div id="display" class="display">?</div>
     </section>
 
     <section class="card">
-      <h2>Quiz</h2>
+      <h2 id="quizTitle">Quiz</h2>
       <p id="question">Press “New quiz”</p>
       <div id="options" class="options"></div>
       <div class="row">
